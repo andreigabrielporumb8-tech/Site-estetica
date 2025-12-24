@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estetica — Produse premium</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#">Estetica</a>
+      <nav class="menu">
+        <a href="#produse">Produse</a>
+        <a href="#beneficii">Beneficii</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#produse">Vezi catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Îngrijire a pielii • Estetică • Premium</p>
+          <h1>Simplitate. Eficiență. <span>Rezultate vizibile.</span></h1>
+          <p class="lead">
+            Produse estetice selectate pentru rutine curate și elegante.
+            Formule moderne, texturi fine, ambalaje minimaliste.
+          </p>
+          <div class="cta">
+            <a class="btn" href="#produse">Descoperă produsele</a>
+            <a class="btn ghost" href="#contact">Cere recomandare</a>
+          </div>
+          <div class="meta">
+            <div><strong>Livrare rapidă</strong><span>24–48h</span></div>
+            <div><strong>Consultanță</strong><span>gratuită</span></div>
+            <div><strong>Plăți</strong><span>ramburs / card*</span></div>
+          </div>
+          <p class="note">* dacă integrezi ulterior un procesator de plăți.</p>
+        </div>
+
+        <div class="hero-card">
+          <div class="glass">
+            <div class="badge">Nou</div>
+            <h3>Ser cu Vitamina C</h3>
+            <p>Iluminare + uniformizare. Textură ușoară, finisaj catifelat.</p>
+            <div class="price-row">
+              <span class="price">149 RON</span>
+              <a class="mini" href="#contact">Întreabă</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produse" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Produse</h2>
+          <p>Catalog simplu, curat, ușor de extins.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"></div>
+            <h3>Crema hidratantă</h3>
+            <p>Barieră + hidratare pentru zi de zi.</p>
+            <div class="card-foot">
+              <span>119 RON</span>
+              <button class="chip">Detalii</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb alt"></div>
+            <h3>Ser retinol</h3>
+            <p>Textură fină, rutină de seară.</p>
+            <div class="card-foot">
+              <span>169 RON</span>
+              <button class="chip">Detalii</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb alt2"></div>
+            <h3>SPF 50+</h3>
+            <p>Protecție zilnică, fără luciu.</p>
+            <div class="card-foot">
+              <span>99 RON</span>
+              <button class="chip">Detalii</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb alt3"></div>
+            <h3>Cleanser delicat</h3>
+            <p>Curățare blândă, fără a usca.</p>
+            <div class="card-foot">
+              <span>79 RON</span>
+              <button class="chip">Detalii</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficii" class="section soft">
+      <div class="container">
+        <div class="section-head">
+          <h2>De ce Estetica</h2>
+          <p>Un vibe premium fără aglomerație.</p>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <h4>Design minimal</h4>
+            <p>Focus pe produs, nu pe haos vizual.</p>
+          </div>
+          <div class="feature">
+            <h4>Texte clare</h4>
+            <p>Mesaje scurte, convingătoare, ușor de citit.</p>
+          </div>
+          <div class="feature">
+            <h4>Scalabil</h4>
+            <p>Adaugi produse noi copiind un singur “card”.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact">
+          <div>
+            <h2>Contact</h2>
+            <p>Spune-mi ce tip de piele ai și ce rezultate vrei. Îți recomand o rutină.</p>
+            <ul class="list">
+              <li>📩 Email: nume@exemplu.ro</li>
+              <li>📞 Telefon: 07xx xxx xxx</li>
+              <li>📍 Oraș: București</li>
+            </ul>
+          </div>
+
+          <form class="form" onsubmit="return false;">
+            <label>Nume
+              <input placeholder="Numele tău" />
+            </label>
+            <label>Email
+              <input type="email" placeholder="email@exemplu.ro" />
+            </label>
+            <label>Mesaj
+              <textarea rows="4" placeholder="Ce te interesează?"></textarea>
+            </label>
+            <button class="btn" type="submit">Trimite</button>
+            <p class="note">* formular demo (fără trimitere reală). Îl conectăm ulterior.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-inner">
+      <p>© <span id="y"></span> Estetica. Toate drepturile rezervate.</p>
+      <div class="links">
+        <a href="#">Termeni</a>
+        <a href="#">Confidențialitate</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
